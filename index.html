@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Virtual Assistant</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <div class="header">
+        <div class="avatar">
+          <span>🤖</span>
+        </div>
+        <div class="header-info">
+          <h1>AI Virtual Assistant</h1>
+          <span class="status" id="status">● Online</span>
+        </div>
+        <button class="clear-btn" id="clearBtn" title="Clear conversation">🗑️</button>
+      </div>
+
+      <!-- Chat Messages -->
+      <div class="chat-box" id="chatBox">
+        <div class="message bot-message">
+          <div class="message-bubble">
+            👋 Hello! I'm your AI Virtual Assistant. You can <strong>type</strong> or use the
+            <strong>🎤 microphone</strong> to talk to me. How can I help you today?
+          </div>
+          <div class="message-time">Just now</div>
+        </div>
+      </div>
+
+      <!-- Typing Indicator -->
+      <div class="typing-indicator" id="typingIndicator" style="display: none">
+        <span></span><span></span><span></span>
+        <small>AI is thinking...</small>
+      </div>
+
+      <!-- Input Area -->
+      <div class="input-area">
+        <button class="mic-btn" id="micBtn" title="Click to speak">🎤</button>
+        <input
+          type="text"
+          id="userInput"
+          placeholder="Type your message or click 🎤 to speak..."
+          autocomplete="off"
+        />
+        <button class="send-btn" id="sendBtn">Send ➤</button>
+      </div>
+
+      <!-- Voice Status -->
+      <div class="voice-status" id="voiceStatus" style="display: none">
+        🎙️ Listening... Speak now
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
